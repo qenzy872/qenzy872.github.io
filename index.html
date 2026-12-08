@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gemini Pro — инструкция | qenzy1337</title>
+<meta name="description" content="Gemini Pro — пошаговая инструкция по активации: закрытие платёжного профиля, настройка 2FA-ключа и отправка данных продавцу.">
+<meta name="theme-color" content="#0c1220">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="mast"><div class="shell bar">
+  <a class="brand" href="#top"><span class="logo">Q</span><span class="brand-name">qenzy1337</span><span class="tag" data-i18n="guide_label">инструкция</span></a>
+  <div class="utilities">
+    <div class="lang-toggle">
+      <button type="button" data-lang-btn="ru">RU</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="funpay-btn" href="https://funpay.com/users/11978333/" target="_blank" rel="noopener"><span data-i18n="funpay_label">Написать продавцу</span></a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="shell">
+  <div class="spectrum" aria-hidden="true"></div>
+  <h1 data-i18n="hero_title">Gemini Pro — активация за 3 шага</h1>
+  <p data-i18n="hero_lead">Подготовка аккаунта, настройка 2FA-ключа и отправка данных продавцу. Выполняйте шаги строго по порядку.</p>
+  <div class="chips">
+    <span class="chip" data-i18n="chip1">3 обязательных шага</span>
+    <span class="chip" data-i18n="chip2">≈15 минут</span>
+    <span class="chip" data-i18n="chip3">RU / EN</span>
+  </div>
+</div></section>
+
+<section class="progress-sec"><div class="shell progress-box">
+  <div class="progress-top">
+    <b data-i18n="progress_title">Прогресс</b>
+    <span id="progress-text">0 / 4</span>
+    <button type="button" id="reset-btn" data-i18n="reset">Сбросить</button>
+  </div>
+  <div class="pbar"><div class="pfill" id="pfill"></div></div>
+</div></section>
+
+<main class="shell" id="main">
+
+<!-- ===== ШАГ 0: ПРАВИЛА ===== -->
+<section class="step" data-step="0" id="rules">
+<div class="step-inner">
+  <div class="step-head"><span class="step-num">0</span><div><p class="kicker" data-i18n="s0_k">Перед началом</p><h2 data-i18n="s0_t">Правила покупки</h2></div></div>
+  <div class="card">
+    <p class="rule-big" data-i18n="rules_big">Подписка активирована — услуга оказана.</p>
+    <p class="rule-desc" data-i18n="rules_desc">Это единственный принцип, других гарантий нет: если позже подписка отвалится или аккаунт попадёт под проверки — поддержка не оказывается.</p>
+    <ul class="rule-list">
+      <li data-i18n="r1">Аккаунты, у которых подписка уже отваливалась, повторно не активируются.</li>
+      <li data-i18n="r2">Перед активацией: закройте платёжный профиль, выйдите из семейной группы, убедитесь что нет активной подписки.</li>
+      <li data-i18n="r3">Подписка включается автоматически и может триггернуть проверки Google — после включения поддержки нет.</li>
+      <li data-i18n="r4">Если капча не прошла — повторите попытку или смените аккаунт.</li>
+      <li data-i18n="r5">После активации доступны все модели; вход в Antigravity зависит от аккаунта.</li>
+    </ul>
+  </div>
+  <div class="danger-card"><div class="d-ic">⚠️</div><div><p class="d-title" data-i18n="danger_title">После успешной активации НЕ закрывайте платёжный профиль!</p><p class="d-desc" data-i18n="danger_desc">Это может привести к потере подписки.</p></div></div>
+  <div class="mark-row"><button type="button" class="mark-btn" data-mark="0"><span class="mark-ic">✓</span><span class="mark-label"></span></button></div>
+</div>
+</section>
+
+<!-- ===== ШАГ 1: ПЛАТЁЖНЫЙ ПРОФИЛЬ ===== -->
+<section class="step" data-step="1" id="step-1">
+<div class="step-inner">
+  <div class="step-head"><span class="step-num">1</span><div><p class="kicker" data-i18n="s1_k">Шаг 1</p><h2 data-i18n="s1_t">Закройте платёжный профиль</h2></div></div>
+  <p class="intro" data-i18n="s1_intro">Под аккаунтом Google, который будет активироваться, откройте страницу настроек платежей. Зайдите в «Настройки», прокрутите в самый низ, нажмите «Закрыть платёжный профиль» и подтвердите.</p>
+  <div class="addr"><code dir="ltr">https://payments.google.com/gp/w/home/settings</code>
+    <div class="addr-actions">
+      <a class="addr-btn" href="https://payments.google.com/gp/w/home/settings" target="_blank" rel="noopener"><span data-i18n="btn_open">Открыть</span><span class="ext">↗</span></a>
+      <button type="button" class="addr-btn" data-copy-addr><span data-i18n="btn_copy">Копировать</span></button>
+    </div>
+  </div>
+  <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/pay-close.webp" alt="Google Payments: close payment profile" loading="lazy" decoding="async"></figure>
+  <div class="mark-row"><button type="button" class="mark-btn" data-mark="1"><span class="mark-ic">✓</span><span class="mark-label"></span></button></div>
+</div>
+</section>
+
+<!-- ===== ШАГ 2: 2FA ===== -->
+<section class="step" data-step="2" id="step-2">
+<div class="step-inner">
+  <div class="step-head"><span class="step-num">2</span><div><p class="kicker" data-i18n="s2_k">Шаг 2</p><h2 data-i18n="s2_t">2FA-ключ</h2></div></div>
+  <p class="intro" data-i18n="s2_intro">2FA-ключ — это строка из букв и цифр длиной 16+ символов. Это НЕ шестизначный динамический код.</p>
+  <p class="key-sample"><span data-i18n="key_label">Формат примера</span><code dir="ltr">ABCDEFGHIJKLMNOPQRSTUVWXYZ234567</code></p>
+  <div class="split">
+    <div class="split-card hl"><h3 data-i18n="card_a_t">Купленный аккаунт</h3><p data-i18n="card_a_p">Последний блок в выдаче на FunPay — и есть ваш 2FA-ключ. Используйте его как есть, ничего перенастраивать не нужно.</p><a class="ref-link" href="#step-3"><span data-i18n="card_a_link">К шагу 3 →</span></a></div>
+    <div class="split-card"><h3 data-i18n="card_b_t">Свой аккаунт</h3><p data-i18n="card_b_p">Удалите старый аутентификатор и настройте новый по инструкции ниже (8 скриншотов).</p></div>
+  </div>
+  <ol class="ss-list">
+    <li>
+      <p class="ss-t" data-i18n="ss1">Откройте Google Аккаунт → слева «Безопасность» → «Двухэтапная аутентификация».</p>
+      <div class="addr"><code dir="ltr">https://myaccount.google.com/</code>
+        <div class="addr-actions">
+          <a class="addr-btn" href="https://myaccount.google.com/" target="_blank" rel="noopener"><span data-i18n="btn_open">Открыть</span><span class="ext">↗</span></a>
+          <button type="button" class="addr-btn" data-copy-addr><span data-i18n="btn_copy">Копировать</span></button>
+        </div>
+      </div>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa1.webp" alt="Security and sign-in, 2-Step Verification" loading="lazy" decoding="async"></figure>
+    </li>
+    <li><p class="ss-t" data-i18n="ss2">Нажмите «Authenticator».</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa2.webp" alt="Authenticator" loading="lazy" decoding="async"></figure></li>
+    <li><p class="ss-t" data-i18n="ss3">Если аутентификатор уже привязан — удалите старый (иконка корзины справа). Если нет — пропускайте.</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa3.webp" alt="Delete old authenticator" loading="lazy" decoding="async"></figure></li>
+    <li><p class="ss-t" data-i18n="ss4">Нажмите «+ Настроить аутентификатор».</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa4.webp" alt="Set up authenticator" loading="lazy" decoding="async"></figure></li>
+    <li><p class="ss-t" data-i18n="ss5">Когда появится QR-код — нажмите «Не можете отсканировать?». Страница покажет строку ключа.</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa5.webp" alt="Can't scan the QR code" loading="lazy" decoding="async"></figure></li>
+    <li>
+      <p class="ss-t" data-i18n="ss6">Вставьте ключ на 2fa.run и нажмите «Получить код». Скопируйте строку без пробелов (которая показана как секрет) и сохраните — она понадобится на шаге 3.</p>
+      <div class="addr"><code dir="ltr">https://2fa.run</code>
+        <div class="addr-actions">
+          <a class="addr-btn" href="https://2fa.run" target="_blank" rel="noopener"><span data-i18n="btn_open">Открыть</span><span class="ext">↗</span></a>
+          <button type="button" class="addr-btn" data-copy-addr><span data-i18n="btn_copy">Копировать</span></button>
+        </div>
+      </div>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa6.webp" alt="2fa.run secret key" loading="lazy" decoding="async"></figure>
+    </li>
+    <li><p class="ss-t" data-i18n="ss7">Вернитесь в Google → «Далее» → введите 6-значный код с 2fa.run → «Проверить».</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa7.webp" alt="Enter verification code" loading="lazy" decoding="async"></figure></li>
+    <li><p class="ss-t" data-i18n="ss8">Убедитесь, что 2FA включена: внизу должно быть «Отключить двухэтапную аутентификацию» (не нажимайте!). Если видите кнопку «Включить» — включите.</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/tfa8.webp" alt="Confirm 2-Step Verification is on" loading="lazy" decoding="async"></figure></li>
+  </ol>
+  <div class="warn-card"><span class="w-ic">⚠️</span><p data-i18n="s2_warn">Обязательно нажмите «Проверить» и убедитесь, что 2FA включена. Иначе при активации будет ошибка «Authenticator not found».</p></div>
+  <div class="mark-row"><button type="button" class="mark-btn" data-mark="2"><span class="mark-ic">✓</span><span class="mark-label"></span></button></div>
+</div>
+</section>
+
+<!-- ===== ШАГ 3: ОТПРАВКА ДАННЫХ ===== -->
+<section class="step" data-step="3" id="step-3">
+<div class="step-inner">
+  <div class="step-head"><span class="step-num">3</span><div><p class="kicker" data-i18n="s3_k">Шаг 3</p><h2 data-i18n="s3_t">Отправка данных продавцу</h2></div></div>
+  <p class="intro" data-i18n="s3_intro">Заполните поля и отправьте всё продавцу (qenzy1337) в личные сообщения на FunPay.</p>
+  <div class="form-card">
+    <div class="field"><label data-i18n="f1_label">Почта аккаунта Google *</label>
+      <div class="input-row"><input id="f-mail" type="text" autocomplete="off" spellcheck="false" placeholder="account@gmail.com" data-i18n-ph="f1_ph">
+      <button type="button" class="mini-btn" data-copy-input="f-mail" title="Copy">⧉</button></div></div>
+    <div class="field"><label data-i18n="f2_label">Пароль *</label>
+      <div class="input-row"><input id="f-pass" type="text" autocomplete="off" spellcheck="false" placeholder="password" data-i18n-ph="f2_ph">
+      <button type="button" class="mini-btn" data-copy-input="f-pass" title="Copy">⧉</button></div></div>
+    <div class="field"><label data-i18n="f3_label">2FA-ключ * <small data-i18n="f3_hint">(16+ символов, не 6-значный код)</small></label>
+      <div class="input-row"><input id="f-2fa" type="text" autocomplete="off" spellcheck="false" placeholder="JBSWY3DPEHPK3PXP" data-i18n-ph="f3_ph">
+      <button type="button" class="mini-btn" data-copy-input="f-2fa" title="Copy">⧉</button></div></div>
+    <div class="field"><label data-i18n="f4_label">Резервная почта <small data-i18n="f4_opt">(необязательно)</small></label>
+      <div class="input-row"><input id="f-aux" type="text" autocomplete="off" spellcheck="false" placeholder="backup@gmail.com" data-i18n-ph="f4_ph">
+      <button type="button" class="mini-btn" data-copy-input="f-aux" title="Copy">⧉</button></div></div>
+    <div class="btn-row">
+      <button type="button" class="big-btn" id="copy-all"><span data-i18n="copy_all">Скопировать всё</span></button>
+      <a class="big-btn primary" href="https://funpay.com/users/11978333/" target="_blank" rel="noopener"><span data-i18n="to_funpay">Открыть FunPay ↗</span></a>
+    </div>
+  </div>
+  <div class="status-bar"><div class="s-ic">ℹ️</div><div><p class="s-title" data-i18n="status_title">Не отправляйте повторно!</p><p class="s-desc" data-i18n="status_desc">Обычно активация занимает 10–15 минут. Статус и ошибки придут от продавца. Если что-то пошло не так — напишите в ЛС FunPay.</p></div></div>
+  <div class="ignore-grid">
+    <div class="ignore-card"><span class="ok-tag"><i></i><span data-i18n="tag_noaction">Ничего не делать</span></span>
+      <h3 data-i18n="ig1_t">Появилась страница «подбор чисел»</h3>
+      <p data-i18n="ig1_p">Не нажимайте ни на какие числа — просто ждите результата активации.</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/match-number.webp" alt="Google: match numbers" loading="lazy" decoding="async"></figure></div>
+    <div class="ignore-card"><span class="ok-tag"><i></i><span data-i18n="tag_noaction2">Ничего не делать</span></span>
+      <h3 data-i18n="ig2_t">«Необычный вход заблокирован»</h3>
+      <p data-i18n="ig2_p">Не нажимайте обе кнопки и не меняйте пароль — система обработает автоматически.</p>
+      <figure class="shot-card"><img src="https://suzhe.ai/static/aboutgemini/blocked-login.webp" alt="Google: blocked login attempt" loading="lazy" decoding="async"></figure></div>
+  </div>
+  <div class="danger-card"><div class="d-ic">⚠️</div><div><p class="d-title" data-i18n="danger_title2">После успешной активации НЕ закрывайте платёжный профиль!</p><p class="d-desc" data-i18n="danger_desc2">Это может привести к потере подписки.</p></div></div>
+  <div class="mark-row"><button type="button" class="mark-btn" data-mark="3"><span class="mark-ic">✓</span><span class="mark-label"></span></button></div>
+</div>
+</section>
+
+<!-- ===== ТРУБЛШУТИНГ ===== -->
+<section class="step ts" id="trouble">
+<div class="step-inner">
+  <div class="step-head"><span class="step-num">?</span><div><p class="kicker" data-i18n="ts_k">Troubleshooting</p><h2 data-i18n="ts_t">Если активация не прошла</h2></div></div>
+  <p class="intro" data-i18n="ts_intro">Сверьте ошибку с ответом продавца и действуйте по ситуации:</p>
+  <ol class="fix-list">
+    <li><b data-i18n="e1t">Ошибка капчи</b><p data-i18n="e1d">Просто повторите отправку; не помогло — смените аккаунт. Ключ не сгорает.</p></li>
+    <li><b data-i18n="e2t">Не удалось подтвердить личность</b><p data-i18n="e2d">Аккаунт под проверкой Google — попробуйте на следующий день или смените аккаунт.</p></li>
+    <li><b data-i18n="e3t">Не загрузилась страница оплаты</b><p data-i18n="e3d">Разовая ошибка загрузки — отправьте ещё раз.</p></li>
+    <li><b data-i18n="e4t">Риск-контроль платежей</b><p data-i18n="e4d">Чаще всего была старая подписка — смените аккаунт.</p></li>
+    <li><b data-i18n="e5t">Ошибка 2FA</b><p data-i18n="e5d">2FA настроена неверно — перенастройте по шагу 2 и отправьте новый ключ.</p></li>
+  </ol>
+</div>
+</section>
+
+</main>
+
+<footer><div class="shell foot">
+  <span class="sign">qenzy1337</span>
+  <div class="foot-links"><a href="https://funpay.com/users/11978333/" target="_blank" rel="noopener"><span data-i18n="foot_funpay">FunPay</span></a><a href="#top"><span data-i18n="foot_top">Наверх ↑</span></a></div>
+</div></footer>
+
+<dialog class="lb" id="lightbox"><div class="lb-box">
+  <button type="button" class="lb-close" id="lb-close" aria-label="Close">✕</button>
+  <img id="lb-img" src="" alt="">
+</div></dialog>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
